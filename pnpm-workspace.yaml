@@ -1,0 +1,11 @@
+packages:
+  - 'frontend'
+  - 'frontend/*'
+  - 'backend'
+  - 'backend/*'
+nodeLinker: hoisted
+preferredWorkspacePackages: true
+publicHoistPattern:
+ - '*'
+sharedWorkspaceLockfile: true
+strictPeerDependencies: false
