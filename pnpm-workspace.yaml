@@ -3,6 +3,8 @@ packages:
   - 'frontend/*'
   - 'backend'
   - 'backend/*'
+  - 'packages'
+  - 'packages/*'
 nodeLinker: hoisted
 preferredWorkspacePackages: true
 publicHoistPattern:
