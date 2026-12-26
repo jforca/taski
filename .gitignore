@@ -1,0 +1,24 @@
+# Rust build output
+/target/
+
+# Secrets and local config
+.env
+.env.*
+
+# Local data (personal, never commit)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# AI models (large files)
+models/
+*.bin
+*.gguf
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
