@@ -68,9 +68,12 @@ review, and test.
   bugs, Sonnet or low effort for small tweaks. `opusplan` mode = Opus plans, Sonnet codes.
 - **Second opinion / reviewer:** Antigravity (Gemini Neon, medium; high when stuck;
   try Helium for small edits). Codex can review too.
-- **Skills:** a design skill adapted to Apple's Human Interface Guidelines, and a
-  well-rated Rust skill extended with our Slint version and rules (e.g. no `unwrap()`,
-  stay idle when hidden).
+- **Skills:** the Rust skill lives in this repo at `.claude/skills/rust-best-practices/`
+  (Taski rules + Apollo GraphQL guide + rust-skills rules). Use it for all Rust work.
+  For visual design, use a design skill (e.g. `frontend-design`) with Apple's Human
+  Interface Guidelines as the direction.
+- **Don't use the `guideme-learn` skill in this repo.** That's for my hand-coded projects;
+  here, write the code directly.
 - Commits follow Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`…).
 
 ## Git workflow for agents
