@@ -73,6 +73,25 @@ review, and test.
   stay idle when hidden).
 - Commits follow Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`…).
 
+## Git workflow for agents
+Commit in small steps as you work. Never one giant commit at the end.
+- **One commit per logical change:** a working piece you could describe in one line
+  (e.g. "add slide-out panel window", "add SQLite schema for gym entries"). Roughly
+  every finished sub-step, typically a few dozen to a couple hundred lines.
+- **Commit only when it builds:** run `cargo build` (and `cargo test` once tests exist)
+  before each commit. Don't commit broken code.
+- **Separate concerns:** don't mix a refactor, a new feature and formatting in one commit.
+  Dependency or config changes get their own `chore:` or `build:` commit.
+- **Messages:** Conventional Commits, imperative and lowercase, with a scope when useful:
+  `feat(panel): slide out from right screen edge`. Add a short body if the why isn't obvious.
+- **Show me the plan of commits** when proposing a multi-step change, so I can see how it
+  will be split.
+- **Branches:** never work directly on `main`. Do each feature on its own branch
+  (e.g. `feat/slide-out-panel`) and make the small commits there.
+- **Pushing and merging:** commit freely on the branch, but ask me before pushing.
+  When a feature is working and clean, I merge it into `main` with a squash merge
+  (one tidy commit per feature on `main`; the detailed history stays in the pull request).
+
 ## Repo history
 This repo started as a web app (TypeScript, Express, Drizzle, React/Vite, pnpm + Turbo).
 That version is preserved on the `archive/web-app` branch. `main` is the Rust rewrite.
